@@ -100,7 +100,7 @@ function debugMessageEnabled(messageType) {
  * @param {...any} args
  */
 function logDebugMessage(messageType, ...args) {
-  if (!debugMessageEnabled(messageType)) { return }
+  // if (!debugMessageEnabled(messageType)) { return }
 
   switch (messageType) {
     case 'SABR_ERROR':
@@ -686,6 +686,8 @@ export function setupSabrScheme(sabrData, getPlayer, getManifest, playerWidth, p
   const initDataCache = new Map()
 
   const poToken = base64ToU8(sabrData.poToken)
+  // eslint-disable-next-line no-console
+  console.info('Po Token length:', poToken.length)
   const videoPlaybackUstreamerConfig = base64ToU8(sabrData.ustreamerConfig)
   const clientInfo = deepCopy(sabrData.clientInfo)
 
