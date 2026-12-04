@@ -109,7 +109,7 @@ async function sharedInit() {
       requestHeaders['Sec-Fetch-Site'] = 'cross-site'
       requestHeaders['Accept-Language'] = '*'
     } else if (url.startsWith('https://www.youtube.com/api/')) {
-      delete requestHeaders['User-Agent']
+      // delete requestHeaders['User-Agent']
     }
 
     // eslint-disable-next-line n/no-callback-literal

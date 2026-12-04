@@ -569,11 +569,13 @@ function runApp() {
       })
     }
 
+    /*
     const fixedUserAgent = session.defaultSession.getUserAgent()
       .split(' ')
       .filter(part => !part.includes('Electron') && !part.includes(packageDetails.productName))
       .join(' ')
     session.defaultSession.setUserAgent(fixedUserAgent)
+    */
 
     // Set CONSENT cookie on reasonable domains
     const consentCookieDomains = [
